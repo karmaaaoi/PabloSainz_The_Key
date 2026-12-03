@@ -165,6 +165,7 @@ GameObject:
   - component: {fileID: 5288879480283484540}
   - component: {fileID: 3418065107021609087}
   - component: {fileID: 16459798193619375}
+  - component: {fileID: 2384797743910227944}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Coin
@@ -229,8 +230,21 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.47986603, y: 0.47130698, z: 0.052553654}
-  m_Center: {x: -0.00023412704, y: 0.24150565, z: -0.0011975765}
+  m_Size: {x: 1.6138983, y: 0.47130698, z: 0.52918863}
+  m_Center: {x: -0.06553173, y: 0.24150565, z: -0.020757914}
+--- !u!114 &2384797743910227944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8679713457355203705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6dac9b57b1ea7e48ae3c64f4eac5ca0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  collectable: 0
 --- !u!1001 &89030166098269148
 PrefabInstance:
   m_ObjectHideFlags: 0
