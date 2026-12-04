@@ -40,21 +40,19 @@ public class Player_Controler : MonoBehaviour
         if (hit.gameObject.CompareTag("Coin"))
         {
 
-            //collectable_controller collectable = hit.gameObject.GetComponent<collectable_controller>();
-            //if(collectable == null)
-            //{
-            //    Debug.Log("Not conectable");
-            //}
-            //if (collectable.collectable == false)
-            //{
-            //    collectable.collectable = true;
-            //    //sumar 1 a la moneda
-            //    //mostrar en consola texto de cuantas monedas tienes
-            //    Debug.Log("moneda" + coinCollete);
-            //    //destruir moneda
-            //}
+            collectable_controller collectable = hit.gameObject.GetComponent<collectable_controller>();
+            if (collectable.collectable == false)
+            {
+                collectable.collectable = true;
                 manager.CollectCoin();
                 Destroy(hit.gameObject);
+                //sumar 1 a la moneda
+                //mostrar en consola texto de cuantas monedas tienes
+                Debug.Log("moneda" + coinCollete);
+                //destruir moneda
+            }
+           
+                
         }
 
         Debug.Log("Collided with: " + hit.gameObject.name);

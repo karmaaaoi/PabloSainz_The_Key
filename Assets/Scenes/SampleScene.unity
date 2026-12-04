@@ -4020,7 +4020,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   marcadorText: {fileID: 0}
   coinColleted: 0
-  coinsCounted: {fileID: 838023950}
+  coinsCounted: {fileID: 356600377}
 --- !u!1 &1973227249
 GameObject:
   m_ObjectHideFlags: 0
